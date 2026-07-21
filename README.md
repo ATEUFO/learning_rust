@@ -8,7 +8,7 @@ If you want to know about variables , types , control flow , functions , structs
 
 ## plan (work in progress)
 
-- Secure Password Generator
+- Secure Password Generator ✅
 - Schedule Manager (CLI)
 - Block Generator (Blockchain Simulator)
 - API Load Testing Tool
